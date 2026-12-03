@@ -1,0 +1,73 @@
+<resources>
+    <!-- General Application Strings -->
+    <string name="app_name">StudyMate AI</string>
+    <string name="app_tagline">Smart Student Study Planner</string>
+    <string name="welcome_subtitle">Your AI-Powered Academic Companion</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_get_started">Get Started</string>
+    <string name="splash_welcome">Welcome to StudyMate AI</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue your study journey</string>
+    <string name="hint_email_username">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="link_forgot_password">Forgot Password?</string>
+    <string name="text_no_account">Don\'t have an account? </string>
+    <string name="link_register">Register Here</string>
+
+    <!-- Registration Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Fill in details to register as a student</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register">Register</string>
+    <string name="text_already_account">Already have an account? </string>
+    <string name="link_login">Login Here</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_subtitle">Enter your registered email address to receive reset instructions.</string>
+    <string name="btn_recover">Recover Password</string>
+    <string name="link_back_to_login">Back to Login</string>
+
+    <!-- Reset Password Screen -->
+    <string name="reset_title">Reset Password</string>
+    <string name="reset_subtitle">Enter your new password below.</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="hint_confirm_new_password">Confirm New Password</string>
+    <string name="btn_reset_password">Reset Password</string>
+
+    <!-- Dashboard Screen -->
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="dashboard_subtitle">Choose a module to boost your learning</string>
+    <string name="module_subjects">My Subjects</string>
+    <string name="module_tasks">My Tasks</string>
+    <string name="module_planner">Study Planner</string>
+    <string name="module_ai_assistant">AI Assistant</string>
+    <string name="module_progress">Progress</string>
+    <string name="btn_view_profile">My Profile</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Student Profile</string>
+    <string name="label_full_name">Full Name:</string>
+    <string name="label_email">Email Address:</string>
+    <string name="label_role">Role: Student</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Toast & Error Validation Messages -->
+    <string name="error_empty_email">Please enter your email or username</string>
+    <string name="error_empty_password">Please enter your password</string>
+    <string name="error_invalid_credentials">Invalid email/username or password!</string>
+    <string name="error_empty_name">Please enter your full name</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_password_match">Passwords do not match</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="msg_register_success">Registration successful! Please login.</string>
+    <string name="msg_recovery_sent">Recovery instructions sent to email!</string>
+    <string name="msg_reset_success">Password reset successfully! Please login.</string>
+    <string name="msg_logout_success">Logged out successfully.</string>
+    <string name="msg_module_clicked">Opened %1$s module</string>
+</resources>
